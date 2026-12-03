@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07070F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="STEREON">
+<title>STEREON | Radio Social Hub</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Rajdhani:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="aud" preload="none" playsinline></audio>
+<div class="frame">
+  <div class="offline" id="offl">Sin conexión a internet</div>
+  <div class="hdr">
+    <div class="hdr-left">
+      <div class="logo"><span class="s">STERE</span><span class="o">ON</span></div>
+      <div class="logo-sub">Tu mejor opción de<br>radio por internet</div>
+    </div>
+    <div class="hdr-clock" id="clockEl">--:--</div>
+  </div>
+  <div class="banner-wrap">
+    <img class="banner-img" id="mainBanner" alt="" onerror="this.style.opacity=0">
+    <div class="banner-ov"></div>
+    <div class="banner-avatar" id="bannerAvatar"><img id="avatarImg" alt="logo"></div>
+  </div>
+  <div class="panels">
+    <div id="panel-radio" class="panel active"><div class="pscroll">
+      <div class="nplay">
+        <div class="ctrl-row">
+          <div class="live-b"><span class="sdot"></span> EN VIVO</div>
+          <button class="cbtn" id="prevBtn" aria-label="Anterior">⏮</button>
+          <button class="pbtn paused-state" id="playBtn" aria-label="Reproducir">▶</button>
+          <button class="cbtn" id="nextBtn" aria-label="Siguiente">⏭</button>
+          <div class="vol-wrap"><span class="vol-ic">🔊</span>
+            <input type="range" class="vol-sl" id="volSl" min="0" max="100" value="80" aria-label="Volumen"></div>
+        </div>
+        <div class="st-img"><img id="plrImg" alt="logo radio">
+          <div class="st-img-ov"><div class="st-nm" id="plrName"></div><div class="st-fr" id="plrFreq"></div><div class="st-tr" id="plrTrack">Presiona play para escuchar</div></div>
+        </div>
+        <div class="viz-strip" id="viz"></div>
+      </div>
+      <div class="sec-hdr"><span class="sec-ttl">Emisoras</span><span class="cnt" id="cnt"></span></div>
+      <div class="sw"><input type="search" class="si" id="q" placeholder="Buscar por nombre, género o frecuencia..." autocomplete="off"></div>
+      <div id="stList"></div>
+      <div style="height:12px"></div>
+    </div></div>
+    <div id="panel-bata" class="panel"><div class="pscroll" id="bataContent"></div></div>
+    <div id="panel-qs" class="panel"><div class="pscroll" id="qsContent"></div></div>
+    <div id="panel-mm" class="panel"><div class="pscroll" id="mmContent"></div></div>
+    <div id="panel-chat" class="panel"></div>
+  </div>
+  <div class="bnav">
+    <button class="nb active" data-tab="radio"><span class="nic">📻</span><span>Radio</span></button>
+    <button class="nb" data-tab="bata"><span class="nic">🏇</span><span>Batacazo</span></button>
+    <button class="nb" data-tab="qs"><span class="nic">🌴</span><span>Nosotros</span></button>
+    <button class="nb" data-tab="mm"><span class="nic">🎬</span><span>Media</span></button>
+    <button class="nb" data-tab="chat"><span class="nic">💬</span><span>Chat</span></button>
+  </div>
+</div>
+<script src="stations.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

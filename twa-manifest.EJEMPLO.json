@@ -1,0 +1,15 @@
+{
+  "packageId": "app.stereon.radio",
+  "host": "TU-USUARIO.github.io",
+  "name": "STEREON Radio",
+  "launcherName": "STEREON",
+  "startUrl": "/index.html",
+  "themeColor": "#07070F",
+  "navigationColor": "#07070F",
+  "backgroundColor": "#07070F",
+  "display": "standalone",
+  "orientation": "portrait",
+  "iconUrl": "https://TU-USUARIO.github.io/icon-512.png",
+  "maskableIconUrl": "https://TU-USUARIO.github.io/icon-maskable-512.png",
+  "enableNotifications": false
+}
